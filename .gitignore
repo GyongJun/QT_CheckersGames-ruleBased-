@@ -1,0 +1,38 @@
+# Qt 자동 생성 파일
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.moc
+
+# Qt Creator 설정 파일
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+CMakeLists.txt.user*
+*.autosave
+
+# 빌드 디렉토리 및 산출물
+build-*/
+*-build-*/
+Makefile*
+*.o
+*.so
+*.a
+*.qm
+*.qmlc
+*.jsc
+
+# 컴파일러 생성 파일
+*.exe
+*.dll
+*.dylib
+*.app
+
+# IDE 설정 (선택사항)
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
