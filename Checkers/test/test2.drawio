@@ -1,0 +1,51 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="Mxzga9M_cXY9cBXUGazN">
+    <mxGraphModel dx="786" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-6" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="190" y="98" as="sourcePoint" />
+            <mxPoint x="190" y="148" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-7" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="190" y="226" as="sourcePoint" />
+            <mxPoint x="189.5" y="276" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-9" value="onSquareClicked(3,3) — клик по пустой клетке" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="20" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-10" value="isPossiblePick(3,3) — можно выбрать?" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="148" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-11" value="false — клетка пуста" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="255" y="276" width="229" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-12" value="Ничего не происходит, ожидание" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="380" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-16" value="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="150" y="18" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-17" value="2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="150" y="148" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="GrxXjkAfwhA0HftYvBOe-18" target="GrxXjkAfwhA0HftYvBOe-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-18" value="3" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="150" y="276" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="GrxXjkAfwhA0HftYvBOe-19" value="4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="150" y="390" width="80" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

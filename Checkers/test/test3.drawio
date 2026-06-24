@@ -1,0 +1,90 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="YDl8bDyvbmjCQ5q6aubz">
+    <mxGraphModel dx="1123" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-8" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="150" y="98" as="sourcePoint" />
+            <mxPoint x="150" y="148" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-9" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="150" y="226" as="sourcePoint" />
+            <mxPoint x="150" y="276" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-10" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="150" y="354" as="sourcePoint" />
+            <mxPoint x="150" y="404" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-11" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="150" y="482" as="sourcePoint" />
+            <mxPoint x="150" y="532" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-12" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="150" y="610" as="sourcePoint" />
+            <mxPoint x="150" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-15" value="selectedPiece = {5,1} — фигура уже выбрана" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="18" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-16" value="onSquareClicked(4,2) — клик по пустой клетке" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="146" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-17" value="isPossibleMove(5,1,4,2) — ход допустим?" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="274" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-18" value="executeMove(5,1,4,2) — перемещение" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="402" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-19" value="changeCurrentTurn() — ход переключен" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="530" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-20" value="isGameOver()? — false" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="241" y="673" width="238" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-21" value="aiPlayerOn? — false, ожидание" style="whiteSpace=wrap;strokeWidth=2;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="230" y="770" width="260" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-28" value="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="110" y="18" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-29" value="2" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="110" y="148" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-30" value="3" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="110" y="276" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-31" value="4" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="110" y="404" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-32" value="5" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="110" y="532" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="m97b0QAJbSHYGoTSu8rz-33" target="m97b0QAJbSHYGoTSu8rz-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-33" value="6" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="110" y="660" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="m97b0QAJbSHYGoTSu8rz-34" value="7" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeWidth=2;direction=south;" vertex="1" parent="1">
+          <mxGeometry x="110" y="770" width="80" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
